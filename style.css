@@ -1,0 +1,311 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Container */
+.container{
+    width:85%;
+    margin:auto;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.profile-img{
+    width:325px;
+    height:325px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:16px;
+    margin-bottom:20px;
+}
+
+/* Main Navigation */
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Theme Button */
+.theme-switch{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:2000;
+}
+
+#theme-toggle{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:20px;
+}
+
+/* Sections */
+.section{
+    padding:70px 0;
+}
+
+.section h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:30px;
+}
+
+/* Education */
+.education-card{
+    display:flex;
+    gap:20px;
+    background:white;
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.education-card img{
+    width:250px;
+    height:160px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* Cards */
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+/* Hobbies */
+.hobby-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.hobby{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:bold;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+/* Footer */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    margin-bottom:20px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+.copyright{
+    margin-top:20px;
+    color:#cbd5e1;
+}
+
+/* Sticky Navbar */
+.sticky-navbar{
+    position: fixed;
+    top: -80px;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    background: rgba(15,23,42,.96);
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 80px 0 20px; /* right side extra space */
+
+    transition: 0.4s ease;
+    z-index: 1500;
+}
+
+.sticky-navbar.show{
+    top:0;
+}
+
+.sticky-profile{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.sticky-name{
+    color:white;
+    font-weight:bold;
+    margin-left:12px;
+    margin-right:auto;
+}
+
+.sticky-nav{
+    margin-left: auto;
+    margin-right: 70px; /* theme button থেকে দূরে */
+}
+
+.sticky-nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 600;
+}
+
+.sticky-nav a:hover{
+    color:#ffd700;
+}
+
+/* Dark Mode */
+.dark-mode{
+    background:#121212;
+    color:#f1f1f1;
+}
+
+.dark-mode .card,
+.dark-mode .education-card,
+.dark-mode .hobby{
+    background:#1e1e1e;
+    color:#f1f1f1;
+}
+
+.dark-mode .section h2{
+    color:#60a5fa;
+}
+
+.dark-mode footer{
+    background:#000;
+}
+
+.dark-mode .sticky-navbar{
+    background:#000;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+    }
+
+    .education-card{
+        flex-direction:column;
+    }
+
+    .education-card img{
+        width:100%;
+        height:220px;
+    }
+
+    .profile-img{
+        width:140px;
+        height:140px;
+    }
+
+    header h1{
+        font-size:24px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .sticky-name{
+        display:none;
+    }
+
+    .sticky-nav a{
+        margin-left:10px;
+        font-size:13px;
+    }
+}
+
+#theme-toggle{
+    width:50px;
+    height:50px;
+
+    position:fixed;
+    top:10px;
+    right:15px;
+
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+
+    z-index:2001;
+}
+
+footer a{
+    color:#60a5fa;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#93c5fd;
+    text-decoration:underline;
+}
